@@ -1,0 +1,15 @@
+{
+    "stats": {
+        "total_followers": 3,
+        "total_following": 4,
+        "not_following_back_count": 2,
+        "followers_not_followed_count": 1
+    },
+    "not_following_back": [
+        "user4",
+        "user5"
+    ],
+    "followers_not_followed": [
+        "user3"
+    ]
+}
